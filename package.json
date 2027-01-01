@@ -10,10 +10,10 @@
     "deploy": "npx wrangler deploy"
   },
   "dependencies": {
-    "astro": "^7.4.13"
+    "astro": "^7.5.3"
   },
   "devDependencies": {
-    "@biomejs/biome": "2.6.8"
+    "@biomejs/biome": "2.6.12"
   },
   "engines": {
     "node": ">=24.12.0"
